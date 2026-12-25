@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Downloaded local AI & TTS models (~800 MB)
+models/
+.cache/
+
+# Temporary audio recordings & generated speech
+*.wav
+*.mp3
+
+# Python cache & IDE files
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
